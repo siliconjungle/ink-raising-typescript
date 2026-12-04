@@ -6,7 +6,7 @@
   "exports": "./index.mjs",
   "dependencies": {
     "@ink/web-syntax": "git+https://github.com/siliconjungle/ink-web-syntax.git#96b40f016100b7be549ae294997e8602c2fbfca2",
-    "@ink/raising-javascript": "git+https://github.com/siliconjungle/ink-raising-javascript.git#198cd78cd1171c0d44a7f37f5192d73ca6134d9a",
+    "@ink/raising-javascript": "git+https://github.com/siliconjungle/ink-raising-javascript.git#74bf456d22e2c3a9b6db0585dd240027c71c9583",
     "@ink/web-ir": "git+https://github.com/siliconjungle/ink-web-ir.git#2e58c36d0a9b7577856936a314f567d83c502b8d"
   },
   "repository": {
