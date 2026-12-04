@@ -1,15 +1,15 @@
 {
   "format": "ink-web-public-source-export-v2",
-  "source_revision": "e13940c569c299ef5d7a0199da04f28a97164914",
+  "source_revision": "a9893a5737620bcd527874e251df56b322095f02",
   "source_package": "@ink/raising-typescript",
   "source_files": {
     "packages/raising-typescript/index.mjs": "a8d8f885e23c2ee8d7cf160a3614a569e01e272caed02cdecfa9428e7a375f9a"
   },
   "internal_dependencies": {
     "@ink/web-syntax": "96b40f016100b7be549ae294997e8602c2fbfca2",
-    "@ink/raising-javascript": "f303eea5aa064b2285cf0377b9af83a94cac02fd",
+    "@ink/raising-javascript": "4dde3146ca900ddf3cb144da8880fd07bd17c6b1",
     "@ink/web-ir": "2e58c36d0a9b7577856936a314f567d83c502b8d"
   },
-  "previous_public_commit": "66779a733e149c7dcc1cad67ccb2655e860e1abf",
+  "previous_public_commit": "0e0d1bdee15e63e5cb151d5809419443e2383d81",
   "scope": "Exact authored implementation/runtime source with derived repository/dependency/documentation metadata. Preserves public Git ancestry. Publication is not a source-equivalence or full language/browser/target/performance claim."
 }
