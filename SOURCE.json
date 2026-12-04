@@ -1,15 +1,15 @@
 {
-  "format": "ink-web-public-source-export-v1",
-  "source_revision": "3ed6ddaa4ac1399c19fecc17b06f679b8a5d60ff",
+  "format": "ink-web-public-source-export-v2",
+  "source_revision": "20e672ce17094d913d218d9c3baaba6ec4195e3a",
   "source_package": "@ink/raising-typescript",
   "source_files": {
-    "packages/raising-typescript/index.mjs": "a8d8f885e23c2ee8d7cf160a3614a569e01e272caed02cdecfa9428e7a375f9a",
-    "packages/raising-typescript/storage-retention.json": "1ba5daab8b7777662f5c3abb9249976d1b823c68dbe4c3266ad614ad844d6e9e"
+    "packages/raising-typescript/index.mjs": "a8d8f885e23c2ee8d7cf160a3614a569e01e272caed02cdecfa9428e7a375f9a"
   },
   "internal_dependencies": {
     "@ink/web-syntax": "96b40f016100b7be549ae294997e8602c2fbfca2",
-    "@ink/raising-javascript": "a836959f7adfdebf7d03e4425716e9328ada4a7c",
+    "@ink/raising-javascript": "46d8173c42dc7d5bc2daa2c5fceb4fb7fdc9cf50",
     "@ink/web-ir": "2e58c36d0a9b7577856936a314f567d83c502b8d"
   },
-  "scope": "Declared authored package/runtime source export. Repository packaging and dependency pins are derived metadata; no frontend/source/target equivalence proof is inferred."
+  "previous_public_commit": "56335759f6b6dabe5b4b3362abc9c8ce4f71cda4",
+  "scope": "Exact authored implementation/runtime source with derived repository/dependency/documentation metadata. Preserves public Git ancestry. Publication is not a source-equivalence or full language/browser/target/performance claim."
 }
